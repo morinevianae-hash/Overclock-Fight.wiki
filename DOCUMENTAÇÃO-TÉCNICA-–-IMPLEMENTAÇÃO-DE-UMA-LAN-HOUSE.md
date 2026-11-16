@@ -126,7 +126,90 @@ Funcionamento das placas de rede.
 Conectividade entre os computadores.
 Comunicação entre os computadores clientes e o servidor.
 Funcionamento adequado do Windows Server.
-Os resultados dos testes devem ser registrados para comprovar o funcionamento da estrutura implementada.
+Os resultados dos testes devem ser registrados para comprovar o funcionamento da estrutura implementada.]
+
+
+**9. Testes e verificações**
+
+Após a preparação dos computadores e do servidor, devem ser realizados testes para verificar o funcionamento da infraestrutura.
+Os testes são importantes para identificar possíveis falhas e garantir que os equipamentos estejam operando corretamente.
+
+**9.1 Teste de inicialização**
+Verificar se os oito computadores clientes conseguem iniciar corretamente e carregar seus respectivos sistemas operacionais.
+
+**9.2 Teste de hardware**
+Verificar o funcionamento dos componentes físicos, incluindo memória RAM, armazenamento, placa de vídeo, teclado, mouse e monitor.
+
+**9.3 Teste de conectividade**
+Uma das maneiras de verificar a comunicação entre dispositivos é utilizar o comando ping.
+
+Esse comando envia solicitações de comunicação para outro endereço IP e verifica se existe resposta.
+
+Exemplo:
+
+ping 192.168.10.2
+
+Nesse exemplo, o computador tenta verificar a comunicação com o endereço IP do servidor apresentado na tabela de planejamento.
+Caso exista resposta, isso indica que há comunicação IP entre os dispositivos, embora não comprove que todos os serviços do servidor estejam funcionando.
+
+**9.4 Teste de comunicação com o servidor**
+Verificar se os computadores clientes conseguem estabelecer comunicação com o servidor.
+
+Caso existam serviços configurados, também devem ser realizados testes específicos para verificar o funcionamento do compartilhamento de arquivos, DNS, DHCP ou outros recursos utilizados.
+
+**9.5 Registro dos resultados**
+Os resultados devem ser registrados para documentar quais testes foram realizados e quais equipamentos apresentaram funcionamento adequado.
+
+
+**10. Problemas encontrados e possíveis soluções**
+
+
+Durante a implementação de uma infraestrutura de rede, podem surgir dificuldades relacionadas aos equipamentos, sistemas operacionais e conexões.
+
+Alguns exemplos são:
+
+Problemas de conexão: podem estar relacionados a cabos desconectados, portas defeituosas ou configurações incorretas de rede.
+
+Drivers desatualizados: podem causar falhas no reconhecimento de componentes e problemas de compatibilidade.
+
+Conflitos de endereço IP: acontecem quando dois dispositivos utilizam o mesmo endereço IP na rede.
+
+Problemas de inicialização: podem estar relacionados a componentes físicos, armazenamento ou configurações do sistema.
+
+Falhas de comunicação com o servidor: podem ocorrer por problemas de conectividade ou configurações inadequadas dos serviços.
+
+A identificação correta da causa é fundamental para aplicar uma solução adequada.
+
+
+**11. Importância do projeto para a área de TI**
+
+O desenvolvimento da Overclock-Fight proporciona experiência prática em diferentes áreas da Tecnologia da Informação.
+
+A montagem dos computadores permite compreender melhor os componentes físicos e suas funções.
+
+A atualização dos drivers demonstra a importância da compatibilidade entre hardware e software.
+
+A configuração do Windows Server apresenta conceitos de administração de sistemas e gerenciamento de redes.
+
+Já a montagem da infraestrutura de rede permite compreender como diferentes dispositivos se comunicam e compartilham recursos.
+
+Esses conhecimentos são importantes para a formação de profissionais que desejam atuar em áreas como suporte técnico, infraestrutura, redes de computadores e administração de sistemas.
+
+**12. Conclusão**
+
+O projeto Overclock-Fight teve como proposta desenvolver uma infraestrutura de LAN House utilizando oito computadores clientes e um computador servidor.
+
+Durante o desenvolvimento, foram trabalhados conceitos relacionados à preparação de equipamentos, atualização de drivers, otimização de sistemas operacionais, organização física e comunicação em rede.
+
+A utilização do Windows Server também permitiu estudar as possibilidades de gerenciamento centralizado de uma infraestrutura de TI.
+
+Além do conhecimento técnico, o projeto proporcionou experiência prática de trabalho em equipe, organização e resolução de problemas.
+
+Dessa forma, a Overclock-Fight representa uma aplicação prática dos conhecimentos adquiridos na área de Desenvolvimento de Sistemas e Tecnologia da Informação, demonstrando como diferentes equipamentos e serviços podem trabalhar em conjunto para formar uma infraestrutura de rede local.
+
+
+
+
 
 
 
